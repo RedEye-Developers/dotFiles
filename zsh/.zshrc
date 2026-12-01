@@ -45,7 +45,7 @@ alias fe='nvim $(fzf -m --preview="bat --color=always {}")'
 alias fc='bat --color=always $(fzf -m --preview="bat --color=always {}")'
 alias cd='z'
 alias q='exit'
-alias an='annotator'
+alias snip='ksnip'
 alias ls='eza -l --color=always --icons=always'
 
 # Exports
@@ -60,6 +60,7 @@ export AWS_SECRET_ACCESS_KEY=test
 export AWS_DEFAULT_REGION=us-east-1
 export _ZO_CASE=insensitive
 export EDITOR=nvim
+export SSL_CERT_DIR="$HOME/.aspnet/dev-certs/trust:/etc/ssl/certs"
 
 # nvim easy_dotnet
 ulimit -n 4096

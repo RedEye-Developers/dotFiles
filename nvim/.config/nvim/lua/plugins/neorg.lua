@@ -34,6 +34,7 @@ return {
 		},
 	},
 	keys = {
-		{ "<C-Enter>", "<Plug>(neorg.esupports.hop.hop-link)", desc = "Open Neorg Link" },
+		{ "<Enter>", "<Plug>(neorg.esupports.hop.hop-link)", desc = "Open Neorg Link" },
+		-- { "<C-Enter>", "<Plug>(neorg.esupports.hop.hop-link)", desc = "Open Neorg Link" },
 	},
 }
