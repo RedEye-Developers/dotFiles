@@ -47,6 +47,7 @@ alias cd='z'
 alias q='exit'
 alias snip='ksnip'
 alias ls='eza -l --color=always --icons=always'
+alias ld='lazydocker'
 
 # Exports
 export PATH="$HOME/.dotnet:$HOME/.dotnet/tools:$HOME/DevTools:$PATH"

@@ -593,7 +593,7 @@ window_size = 'smallest'
 open_default_window = false
 tiled = true
 start_in_terminal_mode = false
-layout = 'bsp'
+layout = "scrolling"
 daemon = true
 
 [tape]
